@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "rules": [
+    {
+      "id": "vscode",
+      "match_regex": "(?i)(Microsoft )?Visual Studio Code",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["code"],
+      "arch_aur": ["visual-studio-code-bin"],
+      "arch_flatpak": null,
+      "notes": "Settings & keybindings migrated to ~/.config/Code/User; extensions restored from vscode-extensions.txt."
+    },
+    {
+      "id": "git",
+      "match_regex": "(?i)^Git(\\s|$)",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["git"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": ".gitconfig and .ssh migrated with LF line endings and 0600 key permissions."
+    },
+    {
+      "id": "github_desktop",
+      "match_regex": "(?i)GitHub Desktop",
+      "strategy": "convert_and_install",
+      "arch_pacman": [],
+      "arch_aur": ["github-desktop-bin"],
+      "arch_flatpak": "io.github.shiftey.Desktop",
+      "notes": "Repositories preserved in migrated Projects/GitHub folders."
+    },
+    {
+      "id": "firefox",
+      "match_regex": "(?i)Mozilla Firefox",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["firefox"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Profiles, bookmarks, and extensions migrated to ~/.mozilla/firefox."
+    },
+    {
+      "id": "chrome",
+      "match_regex": "(?i)Google Chrome",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["chromium"],
+      "arch_aur": ["google-chrome"],
+      "arch_flatpak": null,
+      "notes": "Use Google Sync or migrate Chromium/Chrome profile."
+    },
+    {
+      "id": "opera",
+      "match_regex": "(?i)Opera",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["opera"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Available natively in Arch extra repository."
+    },
+    {
+      "id": "edge",
+      "match_regex": "(?i)Microsoft Edge",
+      "strategy": "replace_with_linux",
+      "arch_pacman": ["firefox"],
+      "arch_aur": ["microsoft-edge-stable-bin"],
+      "arch_flatpak": null,
+      "notes": "Can install Edge from AUR or switch to Firefox/Chromium."
+    },
+    {
+      "id": "obs_studio",
+      "match_regex": "(?i)OBS Studio",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["obs-studio"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Scenes and profiles migrated to ~/.config/obs-studio."
+    },
+    {
+      "id": "vlc",
+      "match_regex": "(?i)VLC media player",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["vlc"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Config migrated to ~/.config/vlc."
+    },
+    {
+      "id": "qbittorrent",
+      "match_regex": "(?i)qBittorrent",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["qbittorrent"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Settings & active torrents migrated to ~/.config/qBittorrent and ~/.local/share/qBittorrent."
+    },
+    {
+      "id": "blender",
+      "match_regex": "(?i)Blender",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["blender"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Preferences and addons migrated to ~/.config/blender."
+    },
+    {
+      "id": "kdenlive",
+      "match_regex": "(?i)Kdenlive",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["kdenlive"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Configs & profiles migrated to ~/.config/kdenliverc and ~/.local/share/kdenlive."
+    },
+    {
+      "id": "discord",
+      "match_regex": "(?i)^Discord$",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["discord"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Cloud-synced account; native Linux package installed via pacman."
+    },
+    {
+      "id": "spotify",
+      "match_regex": "(?i)^Spotify$",
+      "strategy": "convert_and_install",
+      "arch_pacman": [],
+      "arch_aur": ["spotify"],
+      "arch_flatpak": "com.spotify.Client",
+      "notes": "Native Linux client via AUR or Flatpak."
+    },
+    {
+      "id": "telegram",
+      "match_regex": "(?i)Telegram Desktop",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["telegram-desktop"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Native Arch package via pacman."
+    },
+    {
+      "id": "stremio",
+      "match_regex": "(?i)^Stremio$",
+      "strategy": "convert_and_install",
+      "arch_pacman": [],
+      "arch_aur": ["stremio"],
+      "arch_flatpak": "com.stremio.Stremio",
+      "notes": "Native Linux build via AUR or Flatpak."
+    },
+    {
+      "id": "steam",
+      "match_regex": "(?i)^Steam$",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["steam"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Requires [multilib] enabled in /etc/pacman.conf; userdata & Proton saves migrated."
+    },
+    {
+      "id": "pcsx2",
+      "match_regex": "(?i)^PCSX2$",
+      "strategy": "convert_and_install",
+      "arch_pacman": [],
+      "arch_aur": ["pcsx2-git"],
+      "arch_flatpak": "net.pcsx2.PCSX2",
+      "notes": "Memory cards, saves, and BIOS migrated to ~/.config/PCSX2."
+    },
+    {
+      "id": "minecraft_tlauncher",
+      "match_regex": "(?i)(TLauncher|Minecraft|Lunar Client|Feather)",
+      "strategy": "replace_with_linux",
+      "arch_pacman": ["prismlauncher"],
+      "arch_aur": [],
+      "arch_flatpak": "org.prismlauncher.PrismLauncher",
+      "notes": "Replaced by native Linux Prism Launcher; .minecraft worlds preserved in ~/.minecraft/saves."
+    },
+    {
+      "id": "unity_hub",
+      "match_regex": "(?i)Unity Hub|Unity \\d+",
+      "strategy": "convert_and_install",
+      "arch_pacman": [],
+      "arch_aur": ["unityhub"],
+      "arch_flatpak": "com.unity.UnityHub",
+      "notes": "Native Linux Unity Hub; install Unity Editor versions inside Unity Hub on Arch."
+    },
+    {
+      "id": "dotnet_sdk",
+      "match_regex": "(?i)Microsoft \\.NET SDK",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["dotnet-sdk"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Native .NET SDK on Arch Linux."
+    },
+    {
+      "id": "python",
+      "match_regex": "(?i)^Python 3",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["python", "python-pip", "python-pipx"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Python packages recorded in pip-requirements.txt."
+    },
+    {
+      "id": "nodejs",
+      "match_regex": "(?i)^Node\\.js",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["nodejs", "npm"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Global npm packages recorded in npm-globals.txt."
+    },
+    {
+      "id": "virtualbox",
+      "match_regex": "(?i)(Oracle )?VirtualBox",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["virtualbox", "virtualbox-host-modules-arch"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Native Linux VirtualBox (or switch to QEMU/KVM + virt-manager)."
+    },
+    {
+      "id": "vagrant",
+      "match_regex": "(?i)^Vagrant$",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["vagrant"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Native Arch package."
+    },
+    {
+      "id": "tiled",
+      "match_regex": "(?i)^Tiled$",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["tiled"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Config migrated to ~/.config/tiled."
+    },
+    {
+      "id": "libresprite",
+      "match_regex": "(?i)LibreSprite",
+      "strategy": "convert_and_install",
+      "arch_pacman": ["libresprite"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Native Arch package."
+    },
+    {
+      "id": "cloudflare_warp",
+      "match_regex": "(?i)Cloudflare WARP",
+      "strategy": "convert_and_install",
+      "arch_pacman": [],
+      "arch_aur": ["cloudflare-warp-bin"],
+      "arch_flatpak": null,
+      "notes": "Native Linux daemon via AUR."
+    },
+    {
+      "id": "epic_gog",
+      "match_regex": "(?i)(Epic Games Launcher|GOG Galaxy)",
+      "strategy": "replace_with_linux",
+      "arch_pacman": [],
+      "arch_aur": ["heroic-games-launcher-bin"],
+      "arch_flatpak": "com.heroicgameslauncher.hgl",
+      "notes": "Replaced by Heroic Games Launcher (supports Epic, GOG, and Amazon Games via Wine/Proton)."
+    },
+    {
+      "id": "winrar",
+      "match_regex": "(?i)WinRAR",
+      "strategy": "replace_with_linux",
+      "arch_pacman": ["7zip", "unrar", "ark"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Windows-only GUI replaced by 7zip, unrar, and Ark."
+    },
+    {
+      "id": "paint_net",
+      "match_regex": "(?i)Paint\\.NET",
+      "strategy": "replace_with_linux",
+      "arch_pacman": ["pinta", "gimp"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Windows-only .NET app replaced by Pinta (closest UI) and GIMP."
+    },
+    {
+      "id": "minitool",
+      "match_regex": "(?i)MiniTool Partition Wizard",
+      "strategy": "replace_with_linux",
+      "arch_pacman": ["gparted", "partitionmanager"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Replaced by GParted / KDE Partition Manager."
+    },
+    {
+      "id": "poweriso",
+      "match_regex": "(?i)PowerISO",
+      "strategy": "replace_with_linux",
+      "arch_pacman": ["cdemu-daemon"],
+      "arch_aur": ["acetoneiso2"],
+      "arch_flatpak": null,
+      "notes": "Linux mounts ISOs natively with mount -o loop or AcetoneISO/CDEmu."
+    },
+    {
+      "id": "rufus",
+      "match_regex": "(?i)^Rufus$",
+      "strategy": "replace_with_linux",
+      "arch_pacman": [],
+      "arch_aur": ["ventoy-bin"],
+      "arch_flatpak": "io.gitlab.adhami3310.Impression",
+      "notes": "Replaced by Ventoy / Impression / dd."
+    },
+    {
+      "id": "asus_armoury",
+      "match_regex": "(?i)(Armoury Crate|ASUS Framework|AURA Service|AsusProArt)",
+      "strategy": "replace_with_linux",
+      "arch_pacman": [],
+      "arch_aur": ["asusctl", "rog-control-center"],
+      "arch_flatpak": null,
+      "notes": "Windows ASUS bloat replaced by asusctl + rog-control-center (from asus-linux)."
+    },
+    {
+      "id": "rivatuner",
+      "match_regex": "(?i)RivaTuner Statistics Server",
+      "strategy": "replace_with_linux",
+      "arch_pacman": ["mangohud", "goverlay"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Replaced by MangoHud + GOverlay for Linux/Proton FPS & thermals OSD."
+    },
+    {
+      "id": "rainmeter_windhawk",
+      "match_regex": "(?i)(Rainmeter|Windhawk)",
+      "strategy": "replace_with_linux",
+      "arch_pacman": ["conky"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Windows desktop tweaking tools; use KDE Plasma widgets / Waybar / Conky on Arch."
+    },
+    {
+      "id": "onenote",
+      "match_regex": "(?i)Microsoft OneNote",
+      "strategy": "replace_with_linux",
+      "arch_pacman": ["obsidian"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Use OneNote Web or migrate notes to Obsidian; OneNote Notebooks backed up in Documents."
+    },
+    {
+      "id": "matlab",
+      "match_regex": "(?i)^MATLAB",
+      "strategy": "replace_with_linux",
+      "arch_pacman": ["octave"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Download native MATLAB for Linux from MathWorks account, or install GNU Octave via pacman."
+    },
+    {
+      "id": "nvidia_windows",
+      "match_regex": "(?i)^NVIDIA (Graphics Driver|App|HD Audio|PhysX|USBC|FrameView)",
+      "strategy": "replace_with_linux",
+      "arch_pacman": ["nvidia-open", "nvidia-utils", "lib32-nvidia-utils", "nvidia-settings"],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Windows NVIDIA drivers replaced by Arch Linux nvidia-open/nvidia + lib32-nvidia-utils (for Proton)."
+    },
+    {
+      "id": "riot_vanguard",
+      "match_regex": "(?i)(Riot Vanguard|VALORANT|Riot Client)",
+      "strategy": "incompatible_drop",
+      "arch_pacman": [],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "INCOMPATIBLE: Riot Vanguard kernel anti-cheat cannot run on Linux/Wine/Proton."
+    },
+    {
+      "id": "windows_redist",
+      "match_regex": "(?i)(Microsoft Visual C\\+\\+|Microsoft \\.NET Runtime|Microsoft Windows Application|OpenAL|GameSDK Service|AI Noise Cancelation|Mozilla Maintenance|Copilot)",
+      "strategy": "incompatible_drop",
+      "arch_pacman": [],
+      "arch_aur": [],
+      "arch_flatpak": null,
+      "notes": "Windows-only runtime/service; Proton handles Visual C++ redists per-game automatically."
+    }
+  ]
+}

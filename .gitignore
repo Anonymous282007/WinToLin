@@ -1,0 +1,25 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Test and editor output
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+
+# Generated WinToLin backup/export contents
+/payload/
+/manifest.json
+/apps-manifest*.json
+/drives-inventory.json
+/vscode-extensions.txt
+/pip-requirements.txt
+*.wintolin.bak

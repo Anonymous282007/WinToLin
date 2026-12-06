@@ -1,0 +1,753 @@
+{
+  "schema_version": 1,
+  "xdg_user_dirs": [
+    {
+      "id": "desktop",
+      "windows_known_folder": "Desktop",
+      "xdg_env": "XDG_DESKTOP_DIR",
+      "linux_rel_home": "Desktop",
+      "exclude_dirs": []
+    },
+    {
+      "id": "documents",
+      "windows_known_folder": "MyDocuments",
+      "xdg_env": "XDG_DOCUMENTS_DIR",
+      "linux_rel_home": "Documents",
+      "exclude_dirs": [
+        "My Games"
+      ]
+    },
+    {
+      "id": "downloads",
+      "windows_known_folder": "Downloads",
+      "xdg_env": "XDG_DOWNLOAD_DIR",
+      "linux_rel_home": "Downloads",
+      "exclude_dirs": []
+    },
+    {
+      "id": "music",
+      "windows_known_folder": "MyMusic",
+      "xdg_env": "XDG_MUSIC_DIR",
+      "linux_rel_home": "Music",
+      "exclude_dirs": []
+    },
+    {
+      "id": "pictures",
+      "windows_known_folder": "MyPictures",
+      "xdg_env": "XDG_PICTURES_DIR",
+      "linux_rel_home": "Pictures",
+      "exclude_dirs": []
+    },
+    {
+      "id": "videos",
+      "windows_known_folder": "MyVideos",
+      "xdg_env": "XDG_VIDEOS_DIR",
+      "linux_rel_home": "Videos",
+      "exclude_dirs": []
+    }
+  ],
+  "dotfiles_and_configs": [
+    {
+      "id": "ssh",
+      "description": "SSH keys and client config",
+      "windows_path": "%USERPROFILE%\\.ssh",
+      "linux_target": "$HOME/.ssh",
+      "permissions": "ssh"
+    },
+    {
+      "id": "gnupg",
+      "description": "GPG keyring and configuration",
+      "windows_path": "%APPDATA%\\gnupg",
+      "linux_target": "$HOME/.gnupg",
+      "permissions": "private_dir"
+    },
+    {
+      "id": "gitconfig",
+      "description": "Global Git configuration",
+      "windows_path": "%USERPROFILE%\\.gitconfig",
+      "linux_target": "$HOME/.gitconfig",
+      "permissions": "file_644"
+    },
+    {
+      "id": "git_credentials",
+      "description": "Git credentials store",
+      "windows_path": "%USERPROFILE%\\.git-credentials",
+      "linux_target": "$HOME/.git-credentials",
+      "permissions": "file_600"
+    },
+    {
+      "id": "vscode_user",
+      "description": "VS Code user settings, keybindings, and snippets",
+      "windows_path": "%APPDATA%\\Code\\User",
+      "linux_target": "$XDG_CONFIG_HOME/Code/User",
+      "exclude_dirs": [
+        "workspaceStorage",
+        "globalStorage",
+        "History",
+        "CachedData"
+      ],
+      "permissions": "default"
+    },
+    {
+      "id": "nvim",
+      "description": "Neovim configuration",
+      "windows_path": "%LOCALAPPDATA%\\nvim",
+      "linux_target": "$XDG_CONFIG_HOME/nvim",
+      "permissions": "default"
+    },
+    {
+      "id": "obs_studio",
+      "description": "OBS Studio scenes, profiles, and settings",
+      "windows_path": "%APPDATA%\\obs-studio",
+      "linux_target": "$XDG_CONFIG_HOME/obs-studio",
+      "exclude_dirs": [
+        "crashes",
+        "logs",
+        "profiler_data",
+        "plugin_config\\obs-browser"
+      ],
+      "permissions": "default"
+    },
+    {
+      "id": "qbittorrent_config",
+      "description": "qBittorrent configuration",
+      "windows_path": "%APPDATA%\\qBittorrent",
+      "linux_target": "$XDG_CONFIG_HOME/qBittorrent",
+      "permissions": "default"
+    },
+    {
+      "id": "qbittorrent_data",
+      "description": "qBittorrent active torrents and resume data",
+      "windows_path": "%LOCALAPPDATA%\\qBittorrent",
+      "linux_target": "$XDG_DATA_HOME/qBittorrent",
+      "permissions": "default"
+    },
+    {
+      "id": "blender",
+      "description": "Blender user preferences, keymaps, and addons",
+      "windows_path": "%APPDATA%\\Blender Foundation\\Blender",
+      "linux_target": "$XDG_CONFIG_HOME/blender",
+      "permissions": "default"
+    },
+    {
+      "id": "kdenlive_rc",
+      "description": "Kdenlive configuration",
+      "windows_path": "%LOCALAPPDATA%\\kdenliverc",
+      "linux_target": "$XDG_CONFIG_HOME/kdenliverc",
+      "permissions": "default"
+    },
+    {
+      "id": "kdenlive_data",
+      "description": "Kdenlive profiles, effects, and presets",
+      "windows_path": "%APPDATA%\\kdenlive",
+      "linux_target": "$XDG_DATA_HOME/kdenlive",
+      "permissions": "default"
+    },
+    {
+      "id": "vlc",
+      "description": "VLC configuration",
+      "windows_path": "%APPDATA%\\vlc",
+      "linux_target": "$XDG_CONFIG_HOME/vlc",
+      "permissions": "default"
+    },
+    {
+      "id": "firefox_profiles",
+      "description": "Mozilla Firefox profiles, bookmarks, and extensions",
+      "windows_path": "%APPDATA%\\Mozilla\\Firefox",
+      "linux_target": "$HOME/.mozilla/firefox",
+      "exclude_dirs": [
+        "cache2",
+        "startupCache",
+        "OfflineCache",
+        "Crash Reports"
+      ],
+      "permissions": "default"
+    },
+    {
+      "id": "pcsx2",
+      "description": "PCSX2 PS2 emulator memory cards, saves, BIOS, and configs",
+      "windows_path": "%DOCUMENTS%\\PCSX2",
+      "linux_target": "$XDG_CONFIG_HOME/PCSX2",
+      "exclude_dirs": [
+        "cache",
+        "logs"
+      ],
+      "permissions": "default"
+    },
+    {
+      "id": "tiled",
+      "description": "Tiled map editor preferences",
+      "windows_path": "%APPDATA%\\Tiled",
+      "linux_target": "$XDG_CONFIG_HOME/tiled",
+      "permissions": "default"
+    }
+  ],
+  "auto_save_roots": [
+    {
+      "id": "saved_games",
+      "description": "Windows Saved Games folder",
+      "windows_path": "%SAVEDGAMES%",
+      "category": "saved_games",
+      "proton_rel_user": "Saved Games",
+      "exclude_dirs": []
+    },
+    {
+      "id": "my_games",
+      "description": "Documents\\My Games folder",
+      "windows_path": "%DOCUMENTS%\\My Games",
+      "category": "my_games",
+      "proton_rel_user": "Documents/My Games",
+      "exclude_dirs": []
+    },
+    {
+      "id": "appdata_locallow",
+      "description": "AppData\\LocalLow (used by Unity and many indie games)",
+      "windows_path": "%LOCALLOW%",
+      "category": "locallow",
+      "proton_rel_user": "AppData/LocalLow",
+      "exclude_dirs": [
+        "Microsoft",
+        "Temp",
+        "Google",
+        "Mozilla",
+        "Adobe",
+        "Intel",
+        "NVIDIA",
+        "AMD",
+        "Unity",
+        "Sun",
+        "Oracle",
+        "Packages",
+        "BitTorrent.WebView2"
+      ]
+    },
+    {
+      "id": "public_documents_saves",
+      "description": "Public Documents game save folders (CODEX, RUNE, OnlineFix, Steam)",
+      "windows_path": "%PUBLIC%\\Documents",
+      "category": "public_documents",
+      "proton_rel_user": "Documents",
+      "include_only_dirs": [
+        "Steam",
+        "OnlineFix",
+        "EMPRESS",
+        "uPlay"
+      ],
+      "exclude_dirs": []
+    }
+  ],
+  "documents_save_heuristics": {
+    "description": "Automatically detects game save folders located directly inside Documents (outside My Games)",
+    "known_folder_names": [
+      "CD Projekt Red",
+      "CPY_SAVES",
+      "Criterion Games",
+      "Ghost of Tsushima DIRECTOR'S CUT",
+      "Marvel's Spider-Man Remastered",
+      "NBGI",
+      "NFS Most Wanted",
+      "Rockstar Games",
+      "The Last of Us Part I",
+      "The Last of Us Part II",
+      "The Witcher 3",
+      "Paradox Interactive",
+      "Electronic Arts",
+      "BioWare",
+      "Euro Truck Simulator 2",
+      "American Truck Simulator",
+      "Larian Studios",
+      "Mount and Blade II Bannerlord",
+      "BeamNG.drive",
+      "Klei",
+      "CAPCOM",
+      "KONAMI",
+      "WB Games",
+      "Square Enix",
+      "Ubisoft",
+      "FromSoftware",
+      "Rebellion",
+      "SEGA",
+      "SavedGames",
+      "Game Saves"
+    ],
+    "non_game_exclude_names": [
+      "My Games",
+      "PCSX2",
+      "Custom Office Templates",
+      "Default Project",
+      "MATLAB",
+      "MEGA",
+      "OneNote Notebooks",
+      "Rainmeter",
+      "SharedAsLink",
+      "Sound recordings",
+      "WindowsPowerShell",
+      "PowerShell",
+      "Visual Studio 2022",
+      "Projects",
+      "Work"
+    ],
+    "save_file_extensions": [
+      ".sav",
+      ".save",
+      ".sl2",
+      ".sl3",
+      ".mcr",
+      ".ps2",
+      ".ess",
+      ".fos",
+      ".eu4",
+      ".hoi4",
+      ".ck3",
+      ".crp",
+      ".vdf"
+    ],
+    "save_subfolder_keywords": [
+      "save",
+      "saves",
+      "saved",
+      "savegame",
+      "savegames",
+      "gamesaves",
+      "savedata",
+      "profile",
+      "profiles",
+      "slot"
+    ]
+  },
+  "steam": {
+    "windows_userdata_candidates": [
+      "%PROGRAMFILES(X86)%\\Steam\\userdata",
+      "%PROGRAMFILES%\\Steam\\userdata",
+      "%LOCALAPPDATA%\\Steam\\userdata"
+    ],
+    "linux_userdata_target": "$XDG_DATA_HOME/Steam/userdata"
+  },
+  "drive_scan": {
+    "system_skip_dirs": [
+      "Windows",
+      "Program Files",
+      "Program Files (x86)",
+      "ProgramData",
+      "$Recycle.Bin",
+      "System Volume Information",
+      "Recovery",
+      "PerfLogs",
+      "MSOCache",
+      "Users",
+      "WindowsApps",
+      "WpSystem",
+      "WUDownloadCache",
+      "XboxGames",
+      "eSupport",
+      "OneDriveTemp",
+      "Config.Msi",
+      "msdownld.tmp",
+      ".GamingRoot",
+      "DumpStack.log",
+      "DumpStack.log.tmp",
+      "Finish.log",
+      "pagefile.sys",
+      "hiberfil.sys",
+      "swapfile.sys"
+    ],
+    "windows_app_dirs": [
+      "Blender",
+      "kdenlive",
+      "MATLAB",
+      "Microsoft VS Code",
+      "MiniTool Partition Wizard 13",
+      "obs-studio",
+      "PowerISO",
+      "qBittorrent",
+      "rainmeter",
+      "Riot Games",
+      "Unity",
+      "UnityDownload",
+      "Vagrant",
+      "VirtualBox",
+      "windhawk"
+    ],
+    "steam_library_dir_names": [
+      "SteamLibrary",
+      "Steam"
+    ],
+    "game_dir_names": [
+      "Games",
+      "Cracked Games",
+      "Game Download",
+      "Cyberpunk 2077",
+      "Amenti"
+    ]
+  },
+  "known_games": [
+    {
+      "id": "minecraft_java",
+      "name": "Minecraft: Java Edition",
+      "windows_path": "%APPDATA%\\.minecraft\\saves",
+      "linux_native_path": "$HOME/.minecraft/saves",
+      "steam_appid": null,
+      "proton_rel_user": null
+    },
+    {
+      "id": "factorio",
+      "name": "Factorio",
+      "windows_path": "%APPDATA%\\Factorio\\saves",
+      "linux_native_path": "$HOME/.factorio/saves",
+      "steam_appid": "427520",
+      "proton_rel_user": "AppData/Roaming/Factorio/saves"
+    },
+    {
+      "id": "terraria",
+      "name": "Terraria",
+      "windows_path": "%DOCUMENTS%\\My Games\\Terraria",
+      "linux_native_path": "$XDG_DATA_HOME/Terraria",
+      "steam_appid": "105600",
+      "proton_rel_user": "Documents/My Games/Terraria"
+    },
+    {
+      "id": "stardew_valley",
+      "name": "Stardew Valley",
+      "windows_path": "%APPDATA%\\StardewValley\\Saves",
+      "linux_native_path": "$XDG_CONFIG_HOME/StardewValley/Saves",
+      "steam_appid": "413150",
+      "proton_rel_user": "AppData/Roaming/StardewValley/Saves"
+    },
+    {
+      "id": "hollow_knight",
+      "name": "Hollow Knight",
+      "windows_path": "%LOCALLOW%\\Team Cherry\\Hollow Knight",
+      "linux_native_path": "$XDG_CONFIG_HOME/unity3d/Team Cherry/Hollow Knight",
+      "steam_appid": "367520",
+      "proton_rel_user": "AppData/LocalLow/Team Cherry/Hollow Knight"
+    },
+    {
+      "id": "rimworld",
+      "name": "RimWorld",
+      "windows_path": "%LOCALLOW%\\Ludeon Studios\\RimWorld by Ludeon Studios",
+      "linux_native_path": "$XDG_CONFIG_HOME/unity3d/Ludeon Studios/RimWorld by Ludeon Studios",
+      "steam_appid": "294100",
+      "proton_rel_user": "AppData/LocalLow/Ludeon Studios/RimWorld by Ludeon Studios"
+    },
+    {
+      "id": "celeste",
+      "name": "Celeste",
+      "windows_path": "%LOCALAPPDATA%\\Celeste\\Saves",
+      "linux_native_path": "$XDG_DATA_HOME/Celeste/Saves",
+      "steam_appid": "504230",
+      "proton_rel_user": "AppData/Local/Celeste/Saves"
+    },
+    {
+      "id": "undertale",
+      "name": "UNDERTALE",
+      "windows_path": "%LOCALAPPDATA%\\UNDERTALE",
+      "linux_native_path": "$XDG_CONFIG_HOME/UNDERTALE",
+      "steam_appid": "391540",
+      "proton_rel_user": "AppData/Local/UNDERTALE"
+    },
+    {
+      "id": "deltarune",
+      "name": "DELTARUNE",
+      "windows_path": "%LOCALAPPDATA%\\DELTARUNE",
+      "linux_native_path": null,
+      "steam_appid": "1671210",
+      "proton_rel_user": "AppData/Local/DELTARUNE"
+    },
+    {
+      "id": "cyberpunk_2077",
+      "name": "Cyberpunk 2077",
+      "windows_path": "%SAVEDGAMES%\\CD Projekt Red\\Cyberpunk 2077",
+      "linux_native_path": null,
+      "steam_appid": "1091500",
+      "proton_rel_user": "Saved Games/CD Projekt Red/Cyberpunk 2077"
+    },
+    {
+      "id": "witcher_3",
+      "name": "The Witcher 3: Wild Hunt",
+      "windows_path": "%DOCUMENTS%\\The Witcher 3\\gamesaves",
+      "linux_native_path": null,
+      "steam_appid": "292030",
+      "proton_rel_user": "Documents/The Witcher 3/gamesaves"
+    },
+    {
+      "id": "elden_ring",
+      "name": "ELDEN RING",
+      "windows_path": "%APPDATA%\\EldenRing",
+      "linux_native_path": null,
+      "steam_appid": "1245620",
+      "proton_rel_user": "AppData/Roaming/EldenRing"
+    },
+    {
+      "id": "dark_souls_remastered",
+      "name": "DARK SOULS: REMASTERED",
+      "windows_path": "%DOCUMENTS%\\NBGI\\DARK SOULS REMASTERED",
+      "linux_native_path": null,
+      "steam_appid": "570940",
+      "proton_rel_user": "Documents/NBGI/DARK SOULS REMASTERED"
+    },
+    {
+      "id": "dark_souls_3",
+      "name": "DARK SOULS III",
+      "windows_path": "%APPDATA%\\DarkSoulsIII",
+      "linux_native_path": null,
+      "steam_appid": "374320",
+      "proton_rel_user": "AppData/Roaming/DarkSoulsIII"
+    },
+    {
+      "id": "baldurs_gate_3",
+      "name": "Baldur's Gate 3",
+      "windows_path": "%LOCALAPPDATA%\\Larian Studios\\Baldur's Gate 3\\PlayerProfiles",
+      "linux_native_path": null,
+      "steam_appid": "1086940",
+      "proton_rel_user": "AppData/Local/Larian Studios/Baldur's Gate 3/PlayerProfiles"
+    },
+    {
+      "id": "skyrim_se",
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "windows_path": "%DOCUMENTS%\\My Games\\Skyrim Special Edition\\Saves",
+      "linux_native_path": null,
+      "steam_appid": "489830",
+      "proton_rel_user": "Documents/My Games/Skyrim Special Edition/Saves"
+    },
+    {
+      "id": "fallout_4",
+      "name": "Fallout 4",
+      "windows_path": "%DOCUMENTS%\\My Games\\Fallout4\\Saves",
+      "linux_native_path": null,
+      "steam_appid": "377160",
+      "proton_rel_user": "Documents/My Games/Fallout4/Saves"
+    },
+    {
+      "id": "no_mans_sky",
+      "name": "No Man's Sky",
+      "windows_path": "%APPDATA%\\HelloGames\\NMS",
+      "linux_native_path": null,
+      "steam_appid": "275850",
+      "proton_rel_user": "AppData/Roaming/HelloGames/NMS"
+    },
+    {
+      "id": "subnautica",
+      "name": "Subnautica",
+      "windows_path": "%LOCALLOW%\\Unknown Worlds\\Subnautica\\Subnautica\\SavedGames",
+      "linux_native_path": null,
+      "steam_appid": "264710",
+      "proton_rel_user": "AppData/LocalLow/Unknown Worlds/Subnautica/Subnautica/SavedGames"
+    },
+    {
+      "id": "hades",
+      "name": "Hades",
+      "windows_path": "%SAVEDGAMES%\\Hades",
+      "linux_native_path": null,
+      "steam_appid": "1145360",
+      "proton_rel_user": "Saved Games/Hades"
+    },
+    {
+      "id": "hades_2",
+      "name": "Hades II",
+      "windows_path": "%SAVEDGAMES%\\Hades II",
+      "linux_native_path": null,
+      "steam_appid": "1145350",
+      "proton_rel_user": "Saved Games/Hades II"
+    },
+    {
+      "id": "valheim",
+      "name": "Valheim",
+      "windows_path": "%LOCALLOW%\\IronGate\\Valheim",
+      "linux_native_path": "$XDG_CONFIG_HOME/unity3d/IronGate/Valheim",
+      "steam_appid": "892970",
+      "proton_rel_user": "AppData/LocalLow/IronGate/Valheim"
+    },
+    {
+      "id": "palworld",
+      "name": "Palworld",
+      "windows_path": "%LOCALAPPDATA%\\Pal\\Saved\\SaveGames",
+      "linux_native_path": null,
+      "steam_appid": "1623730",
+      "proton_rel_user": "AppData/Local/Pal/Saved/SaveGames"
+    },
+    {
+      "id": "sekiro",
+      "name": "Sekiro: Shadows Die Twice",
+      "windows_path": "%APPDATA%\\Sekiro",
+      "linux_native_path": null,
+      "steam_appid": "814380",
+      "proton_rel_user": "AppData/Roaming/Sekiro"
+    },
+    {
+      "id": "ghost_of_tsushima",
+      "name": "Ghost of Tsushima DIRECTOR'S CUT",
+      "windows_path": "%DOCUMENTS%\\Ghost of Tsushima DIRECTOR'S CUT",
+      "linux_native_path": null,
+      "steam_appid": "2215430",
+      "proton_rel_user": "Documents/Ghost of Tsushima DIRECTOR'S CUT"
+    },
+    {
+      "id": "spiderman_remastered",
+      "name": "Marvel's Spider-Man Remastered",
+      "windows_path": "%DOCUMENTS%\\Marvel's Spider-Man Remastered",
+      "linux_native_path": null,
+      "steam_appid": "1817070",
+      "proton_rel_user": "Documents/Marvel's Spider-Man Remastered"
+    },
+    {
+      "id": "tlou_part_1",
+      "name": "The Last of Us Part I",
+      "windows_path": "%SAVEDGAMES%\\The Last of Us Part I",
+      "linux_native_path": null,
+      "steam_appid": "1888930",
+      "proton_rel_user": "Saved Games/The Last of Us Part I"
+    },
+    {
+      "id": "tlou_part_2_docs",
+      "name": "The Last of Us Part II (Documents)",
+      "windows_path": "%DOCUMENTS%\\The Last of Us Part II",
+      "linux_native_path": null,
+      "steam_appid": "2531310",
+      "proton_rel_user": "Documents/The Last of Us Part II"
+    },
+    {
+      "id": "tlou_part_2_local",
+      "name": "The Last of Us Part II (LocalAppData)",
+      "windows_path": "%LOCALAPPDATA%\\The Last of Us Part II",
+      "linux_native_path": null,
+      "steam_appid": "2531310",
+      "proton_rel_user": "AppData/Local/The Last of Us Part II"
+    },
+    {
+      "id": "nine_sols",
+      "name": "Nine Sols",
+      "windows_path": "%LOCALLOW%\\RedCandleGames\\NineSols",
+      "linux_native_path": null,
+      "steam_appid": "1809540",
+      "proton_rel_user": "AppData/LocalLow/RedCandleGames/NineSols"
+    },
+    {
+      "id": "little_nightmares_ee",
+      "name": "Little Nightmares Enhanced Edition",
+      "windows_path": "%LOCALAPPDATA%\\Little Nightmares Enhanced Edition",
+      "linux_native_path": null,
+      "steam_appid": "2149010",
+      "proton_rel_user": "AppData/Local/Little Nightmares Enhanced Edition"
+    },
+    {
+      "id": "ori_blind_forest_de",
+      "name": "Ori and the Blind Forest: Definitive Edition",
+      "windows_path": "%LOCALAPPDATA%\\Ori and the Blind Forest DE",
+      "linux_native_path": null,
+      "steam_appid": "387290",
+      "proton_rel_user": "AppData/Local/Ori and the Blind Forest DE"
+    },
+    {
+      "id": "tekken_8",
+      "name": "TEKKEN 8",
+      "windows_path": "%LOCALAPPDATA%\\TEKKEN 8",
+      "linux_native_path": null,
+      "steam_appid": "1778820",
+      "proton_rel_user": "AppData/Local/TEKKEN 8"
+    },
+    {
+      "id": "forza_horizon_4",
+      "name": "Forza Horizon 4",
+      "windows_path": "%LOCALAPPDATA%\\ForzaHorizon4",
+      "linux_native_path": null,
+      "steam_appid": "1293830",
+      "proton_rel_user": "AppData/Local/ForzaHorizon4"
+    },
+    {
+      "id": "geometry_dash",
+      "name": "Geometry Dash",
+      "windows_path": "%LOCALAPPDATA%\\GeometryDash",
+      "linux_native_path": null,
+      "steam_appid": "322170",
+      "proton_rel_user": "AppData/Local/GeometryDash"
+    },
+    {
+      "id": "ghostrunner",
+      "name": "Ghostrunner",
+      "windows_path": "%LOCALAPPDATA%\\Ghostrunner",
+      "linux_native_path": null,
+      "steam_appid": "1139900",
+      "proton_rel_user": "AppData/Local/Ghostrunner"
+    },
+    {
+      "id": "yakuza_sega_roaming",
+      "name": "SEGA / Yakuza Saves (Roaming)",
+      "windows_path": "%APPDATA%\\SEGA",
+      "linux_native_path": null,
+      "steam_appid": null,
+      "proton_rel_user": "AppData/Roaming/SEGA"
+    },
+    {
+      "id": "yakuza_sega_local",
+      "name": "SEGA / Yakuza Saves (Local)",
+      "windows_path": "%LOCALAPPDATA%\\SEGA",
+      "linux_native_path": null,
+      "steam_appid": null,
+      "proton_rel_user": "AppData/Local/SEGA"
+    },
+    {
+      "id": "goldberg_steam_emu",
+      "name": "Goldberg SteamEmu Saves",
+      "windows_path": "%APPDATA%\\Goldberg SteamEmu Saves",
+      "linux_native_path": null,
+      "steam_appid": null,
+      "proton_rel_user": "AppData/Roaming/Goldberg SteamEmu Saves"
+    },
+    {
+      "id": "gse_saves",
+      "name": "GSE Saves",
+      "windows_path": "%APPDATA%\\GSE Saves",
+      "linux_native_path": null,
+      "steam_appid": null,
+      "proton_rel_user": "AppData/Roaming/GSE Saves"
+    },
+    {
+      "id": "goldberg_socialclub",
+      "name": "Goldberg SocialClub Emu Saves",
+      "windows_path": "%APPDATA%\\Goldberg SocialClub Emu Saves",
+      "linux_native_path": null,
+      "steam_appid": null,
+      "proton_rel_user": "AppData/Roaming/Goldberg SocialClub Emu Saves"
+    },
+    {
+      "id": "flt_saves",
+      "name": "FLT Game Saves",
+      "windows_path": "%APPDATA%\\FLT",
+      "linux_native_path": null,
+      "steam_appid": null,
+      "proton_rel_user": "AppData/Roaming/FLT"
+    },
+    {
+      "id": "razor1911_saves",
+      "name": "1911 Game Saves",
+      "windows_path": "%APPDATA%\\.1911",
+      "linux_native_path": null,
+      "steam_appid": null,
+      "proton_rel_user": "AppData/Roaming/.1911"
+    },
+    {
+      "id": "renpy_saves",
+      "name": "Ren'Py Game Saves",
+      "windows_path": "%APPDATA%\\RenPy",
+      "linux_native_path": "$HOME/.renpy",
+      "steam_appid": null,
+      "proton_rel_user": "AppData/Roaming/RenPy"
+    },
+    {
+      "id": "red_dead_2",
+      "name": "Red Dead Redemption 2",
+      "windows_path": "%DOCUMENTS%\\Rockstar Games\\Red Dead Redemption 2\\Profiles",
+      "linux_native_path": null,
+      "steam_appid": "1174180",
+      "proton_rel_user": "Documents/Rockstar Games/Red Dead Redemption 2/Profiles"
+    },
+    {
+      "id": "gta_v",
+      "name": "Grand Theft Auto V",
+      "windows_path": "%DOCUMENTS%\\Rockstar Games\\GTA V\\Profiles",
+      "linux_native_path": null,
+      "steam_appid": "271590",
+      "proton_rel_user": "Documents/Rockstar Games/GTA V/Profiles"
+    }
+  ]
+}
